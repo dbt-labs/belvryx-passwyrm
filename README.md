@@ -119,6 +119,6 @@ Failed login attempts (`SSO_LOGIN` with outcome `failure`) do not generate a ses
 
 ---
 ### Verification
-There is no reason you HAVE to verify the files. This isn't a hint or clue but because this is a security interview, here are SHA256 hashes for the provided files are included below (if you happen to want them): 
-d7c06a94ebcfce391dbd7829c84a75044d74ffbc804c8a530f713bce8144e4c0  passwyrm_logs.db
-87f610d07003b024d643ecc87e52dd8489c426a73fb33e1f0897d2f7fb72d1cc  passwyrm_logs.json
+There is no reason you HAVE to verify the files. This isn't a hint or clue but because this is a security interview, here are SHA256 hashes for the provided files (if you happen to want them): 
+`d7c06a94ebcfce391dbd7829c84a75044d74ffbc804c8a530f713bce8144e4c0`  `passwyrm_logs.db`
+`87f610d07003b024d643ecc87e52dd8489c426a73fb33e1f0897d2f7fb72d1cc` `passwyrm_logs.json`
