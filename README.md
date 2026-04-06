@@ -1,4 +1,4 @@
-# Technical Pre-Screen: Review of novel logs from Beltryx's Passwyrm SSO Platform
+# Technical Pre-Screen: Review of novel logs from Belvryx's Passwyrm SSO Platform
 ## Your Task
 
 These logs cover one month of Passwyrm activity (more details about passwyrm below). There are anomalies in this dataset for you to find. You may find zero, one, or you may find more. We don't care how many you find! We care about how you address hard problems.  
@@ -114,7 +114,7 @@ Failed login attempts (`SSO_LOGIN` with outcome `failure`) do not generate a ses
 - This is a parallel universe, you'll notice there are exclusively non-routable IPs in the dataset. You're not expected to do any enrichment. 
 - Passwyrm tries to identify VPN traffic, `is_vpn: true` is ***mostly*** accurate.
 - Employees work from home and connect via residential ISPs or mobile carriers.
-- Beltryx only issues MacBooks but has a BYOD mobile device policy. 
+- Belvryx only issues MacBooks but has a BYOD mobile device policy. 
 
 
 ---
